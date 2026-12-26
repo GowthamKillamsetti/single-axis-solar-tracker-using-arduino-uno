@@ -49,7 +49,21 @@ The system detects differences in light intensity on the left and right sides of
 - `Experimental_Results/` – Sensor readings and observations.
 - `Presentation/` – Project presentation.
 
-## 7. Technologies Used
+## 7. Experimental Results
+
+The experimental testing demonstrated the physical movement of the solar tracker in response to light intensity detected by two LDR sensors.
+
+The following experimental observations were documented:
+
+- Acute-angle LDR readings.
+- Obtuse-angle LDR readings.
+- Servo motor movement at different angular positions.
+- Serial Monitor readings during system operation.
+
+Detailed experimental readings, screenshots, and observations are available in the `Experimental_Results/` folder.
+
+
+## 8. Technologies Used
 
 - Arduino UNO
 - Embedded C/C++
@@ -57,22 +71,22 @@ The system detects differences in light intensity on the left and right sides of
 - Servo motor
 - Sensor-based control system
 
-## 8. Project Scope
+## 9. Project Scope
 
 This project demonstrates automatic solar panel orientation using a single-axis tracking mechanism. It focuses on sensor-based tracking and embedded system implementation.
 
-## 9. Future Improvements
+## 10. Future Improvements
 
 - Add a dual-axis tracking mechanism.
 - Integrate voltage and current monitoring.
 - Implement data logging.
 - Compare energy generation under controlled test conditions.
 
-## 10. Conclusion
+## 11. Conclusion
 
 The project demonstrates how an Arduino-based embedded system can use light sensors and a servo motor to achieve automatic single-axis solar tracking.
 
-## 11. Project Demonstration
+## 12. Project Demonstration
 
 Watch the complete implementation and working demonstration of the Single-Axis Solar Tracking System.
 
