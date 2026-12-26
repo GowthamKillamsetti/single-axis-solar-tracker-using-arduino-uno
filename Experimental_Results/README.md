@@ -79,3 +79,15 @@ The dual-axis solar tracking system was tested at both acute and obtuse angles. 
 
 The experimental testing demonstrated the physical movement of the dual-axis solar tracking system in response to changes in LDR sensor readings. The recorded Serial Monitor values provide supporting evidence of the system's operation.
 
+## 8. Experimental Limitations
+
+The experimental demonstration focused on the physical movement of the dual-axis solar tracking system in response to light intensity detected by LDR sensors.
+
+The following parameters were not measured during testing:
+
+- Solar panel output voltage.
+- Solar panel output current.
+- Electrical output power.
+- Power-generation improvement compared with a fixed solar panel.
+
+Therefore, the experiment demonstrates the tracking mechanism and sensor-based movement but does not establish the improvement in solar energy generation.
