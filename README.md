@@ -71,22 +71,35 @@ Detailed experimental readings, screenshots, and observations are available in t
 - Servo motor
 - Sensor-based control system
 
-## 9. Project Scope
+## 9. Key Learning Outcomes
+
+Through this project, the following concepts and skills were explored:
+
+- Arduino programming using Embedded C/C++.
+- Interfacing analog LDR sensors with Arduino UNO.
+- Controlling a servo motor based on sensor readings.
+- Understanding sensor-based decision-making and automatic tracking.
+- Hardware integration and circuit connections.
+- Testing and debugging using the Arduino Serial Monitor.
+- Understanding the practical implementation of an embedded control system.
+
+
+## 10. Project Scope
 
 This project demonstrates automatic solar panel orientation using a single-axis tracking mechanism. It focuses on sensor-based tracking and embedded system implementation.
 
-## 10. Future Improvements
+## 11. Future Improvements
 
 - Add a dual-axis tracking mechanism.
 - Integrate voltage and current monitoring.
 - Implement data logging.
 - Compare energy generation under controlled test conditions.
 
-## 11. Conclusion
+## 12. Conclusion
 
 The project demonstrates how an Arduino-based embedded system can use light sensors and a servo motor to achieve automatic single-axis solar tracking.
 
-## 12. Project Demonstration
+## 13. Project Demonstration
 
 Watch the complete implementation and working demonstration of the Single-Axis Solar Tracking System.
 
