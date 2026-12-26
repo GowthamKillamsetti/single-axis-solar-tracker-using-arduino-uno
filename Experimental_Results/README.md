@@ -1,4 +1,4 @@
-# Experimental Results – Serial Monitor Readings
+# Experimental Results – Serial Monitor Readings 
 
 ## 1. Overview
 
