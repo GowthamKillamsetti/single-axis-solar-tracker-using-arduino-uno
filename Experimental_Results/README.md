@@ -91,3 +91,24 @@ The following parameters were not measured during testing:
 - Power-generation improvement compared with a fixed solar panel.
 
 Therefore, the experiment demonstrates the tracking mechanism and sensor-based movement but does not establish the improvement in solar energy generation.
+
+## 9. Experimental Setup
+
+### Hardware Used
+
+- 2 LDR (Light Dependent Resistor) sensors for detecting light intensity.
+- Servo motor for physically adjusting the solar tracker position.
+- Arduino microcontroller for processing sensor readings and controlling servo movement.
+- Solar panel mounted on the tracking structure.
+
+### Experimental Procedure
+
+1. The two LDR sensors were exposed to different light intensities.
+2. The Arduino read the sensor values and processed the difference between them.
+3. Based on the sensor readings, the servo motor adjusted the tracker position.
+4. The physical movement was observed at different angular positions.
+5. Serial Monitor readings were recorded during acute-angle and obtuse-angle testing.
+
+### Result
+
+The experimental setup demonstrated physical solar tracking based on variations in light intensity detected by the two LDR sensors.
