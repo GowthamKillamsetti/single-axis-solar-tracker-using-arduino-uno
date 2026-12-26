@@ -1,2 +1,73 @@
-# single-axis-solar-tracker-using-arduino-uno
-An Arduino UNO based single-axis solar tracking system that uses two LDR sensors and a servo motor to orient a solar panel towards the brighter light source.
+# Single-Axis Solar Tracking System Using Arduino UNO
+
+## 1. Project Overview
+
+This project implements a single-axis solar tracking system using an Arduino UNO, two Light Dependent Resistors (LDRs), and a servo motor.
+
+The system detects differences in light intensity on the left and right sides of a solar panel and adjusts its orientation towards the brighter light source.
+
+## 2. Objectives
+
+- Develop an automatic solar tracking mechanism.
+- Measure relative light intensity using LDR sensors.
+- Control panel orientation using a servo motor.
+- Understand the integration of sensors, actuators, and microcontrollers.
+
+## 3. Components Used
+
+| Component | Quantity |
+|---|---:|
+| Arduino UNO | 1 |
+| LDR sensors | 2 |
+| 10kΩ resistors | 2 |
+| Servo motor (180°) | 1 |
+| Solar panel/cell | 1 |
+| Breadboard | 1 |
+| Jumper wires | As required |
+
+## 4. Working Principle
+
+1. Two LDR sensors detect light intensity from opposite sides.
+2. Arduino UNO reads the sensor values through analog input pins.
+3. The controller compares the two readings.
+4. Based on the difference, the servo motor adjusts the solar panel's orientation.
+5. This process repeats continuously to track the brighter light source.
+
+## 5. Hardware Connections
+
+- Left LDR output → A0
+- Right LDR output → A1
+- Servo signal → Digital pin 9
+- LDR voltage dividers use 10kΩ resistors.
+- Servo and Arduino share a common ground.
+
+## 6. Repository Structure
+
+- `Arduino_Code/` – Arduino program.
+- `Circuit_Diagram/` – Circuit diagram.
+- `Hardware_Images/` – Prototype and component photographs.
+- `Experimental_Results/` – Sensor readings and observations.
+- `Presentation/` – Project presentation.
+
+## 7. Technologies Used
+
+- Arduino UNO
+- Embedded C/C++
+- LDR sensors
+- Servo motor
+- Sensor-based control system
+
+## 8. Project Scope
+
+This project demonstrates automatic solar panel orientation using a single-axis tracking mechanism. It focuses on sensor-based tracking and embedded system implementation.
+
+## 9. Future Improvements
+
+- Add a dual-axis tracking mechanism.
+- Integrate voltage and current monitoring.
+- Implement data logging.
+- Compare energy generation under controlled test conditions.
+
+## 10. Conclusion
+
+The project demonstrates how an Arduino-based embedded system can use light sensors and a servo motor to achieve automatic single-axis solar tracking.
