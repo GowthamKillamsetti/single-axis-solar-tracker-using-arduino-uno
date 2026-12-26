@@ -71,3 +71,11 @@ This project demonstrates automatic solar panel orientation using a single-axis 
 ## 10. Conclusion
 
 The project demonstrates how an Arduino-based embedded system can use light sensors and a servo motor to achieve automatic single-axis solar tracking.
+
+## 11. Project Demonstration
+
+Watch the complete implementation and working demonstration of the Single-Axis Solar Tracking System.
+
+[![Solar Tracker Demonstration](https://img.youtube.com/vi/0hl24QOPazc/0.jpg)](https://youtu.be/0hl24QOPazc)
+
+**YouTube Video:** https://youtu.be/0hl24QOPazc
