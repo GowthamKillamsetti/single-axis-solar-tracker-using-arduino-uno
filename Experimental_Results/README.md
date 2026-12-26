@@ -42,3 +42,25 @@ The following readings were recorded using the Serial Monitor during testing of 
 
 **Observation:** The Serial Monitor displays changing LDR sensor readings while the servo angle decreases from 25° to 0°.
 
+## 6. Obtuse-Angle LDR Readings
+
+The following readings were recorded using the Serial Monitor during testing of the dual-axis solar tracking system.
+
+### Observed Parameters
+
+- Left LDR readings: 440–707
+- Right LDR readings: 17–67
+- Servo angle: 111° to 81°
+
+### Sample Experimental Readings
+
+| Left LDR | Right LDR | Servo Angle |
+|---:|---:|---:|
+| 702 | 23 | 111° |
+| 707 | 29 | 110° |
+| 705 | 22 | 109° |
+| 690 | 31 | 108° |
+| 697 | 29 | 107° |
+
+**Observation:** The Serial Monitor displays changing LDR sensor readings while the servo angle decreases from 111° to 81°.
+
