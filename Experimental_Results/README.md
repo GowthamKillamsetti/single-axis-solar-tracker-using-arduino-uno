@@ -17,3 +17,28 @@ The Serial Monitor screenshots are stored in this folder for reference.
 ## 4. Note
 
 These readings represent experimental observations and should be distinguished from MATLAB simulation results.
+
+## 5. Acute-Angle LDR Readings
+
+The following readings were recorded using the Serial Monitor during testing of the dual-axis solar tracking system.
+
+### Observed Parameters
+
+- Left LDR readings: 504–542
+- Right LDR readings: 30–65
+- Servo angle: 25° to 0°
+
+### Sample Experimental Readings
+
+| Left LDR | Right LDR | Servo Angle |
+|---:|---:|---:|
+| 528 | 51 | 25° |
+| 521 | 65 | 24° |
+| 533 | 49 | 23° |
+| 519 | 53 | 11° |
+| 506 | 56 | 9° |
+| 524 | 39 | 1° |
+| 537 | 38 | 0° |
+
+**Observation:** The Serial Monitor displays changing LDR sensor readings while the servo angle decreases from 25° to 0°.
+
