@@ -64,3 +64,18 @@ The following readings were recorded using the Serial Monitor during testing of 
 
 **Observation:** The Serial Monitor displays changing LDR sensor readings while the servo angle decreases from 111° to 81°.
 
+## 7. Overall Experimental Observations
+
+The dual-axis solar tracking system was tested at both acute and obtuse angles. During testing, the solar tracker physically moved in response to the LDR sensor readings.
+
+### Key Observations
+
+1. Both LDR sensors produced varying readings during the experiments.
+2. The servo motor changed its position across the tested angular ranges.
+3. Physical movement of the tracker was observed during both acute-angle and obtuse-angle tests.
+4. Serial Monitor readings provided evidence of sensor responses and servo movement.
+
+### Experimental Conclusion
+
+The experimental testing demonstrated the physical movement of the dual-axis solar tracking system in response to changes in LDR sensor readings. The recorded Serial Monitor values provide supporting evidence of the system's operation.
+
